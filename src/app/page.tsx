@@ -49,7 +49,7 @@ export default function HomePage() {
 
   const loadVaultPayExample = useCallback(async () => {
     try {
-      const res = await fetch("/examples/vaultpay.yaml");
+      const res = await fetch("examples/vaultpay.yaml");
       const text = await res.text();
       await loadSpec(text);
       router.push("/docs");
