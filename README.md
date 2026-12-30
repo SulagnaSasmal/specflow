@@ -152,4 +152,4 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-*Built by [Sulagna Sasmal](https://github.com/SulagnaSasmal) — Senior Technical Writer and Documentation Architect.*
+*Built by [Sulagna Sasmal](https://github.com/SulagnaSasmal) — Documentation Engineer and Information Architect.*
