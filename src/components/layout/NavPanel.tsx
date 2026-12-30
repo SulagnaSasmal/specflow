@@ -133,6 +133,8 @@ export function NavPanel() {
           <div className="text-[10px] text-slate-400 dark:text-slate-500 flex items-center gap-1">
             <span>Built with</span>
             <span className="font-semibold text-indigo-500">SpecFlow</span>
+            <span>by</span>
+            <a href="https://sulagnasasmal.com/" className="underline hover:text-slate-700 dark:hover:text-slate-200">Sulagna Sasmal</a>
           </div>
         </div>
       </nav>

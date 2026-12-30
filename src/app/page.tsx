@@ -256,6 +256,12 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      <footer className="border-t border-[var(--panel-border)] px-6 py-5 text-center">
+        <p className="text-sm text-slate-500 dark:text-slate-400">
+          By <a href="https://sulagnasasmal.com/" className="underline hover:text-slate-900 dark:hover:text-white">Sulagna Sasmal</a>
+        </p>
+      </footer>
     </div>
   );
 }
